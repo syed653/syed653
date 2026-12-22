@@ -1,6 +1,6 @@
 ## Hi, I'm Syed  👋
 
-Software Engineer specialising in DevOps and cloud, currently training at Makers Academy (graduating January 2027). I'm building a strong foundation in full-stack development with Python, Flask, and PostgreSQL, grounded in Test-Driven Development (TDD) and Agile pair programming.
+I'm a Software Engineer specialising in DevOps and Cloud, currently training at Makers Academy (graduating January 2027). I'm building a strong foundation in full-stack development with Python, Flask, and PostgreSQL, grounded in Test-Driven Development (TDD) and Agile pair programming.
 
 Backed by client-facing problem-solving experience from the insurance sector, communicating insurance policy terms clearly to deliver reliable solutions.
 
